@@ -1,6 +1,6 @@
 # AI Lost Object Recovery System
 
-A beginner-friendly portfolio project built with Python and Streamlit.
+A beginner-friendly project built with Python and Streamlit.
 
 ## What it does
 The app helps search for a lost object in video footage that you are authorized to review. It analyzes video frames, detects objects, and shows possible matches for a person to check.

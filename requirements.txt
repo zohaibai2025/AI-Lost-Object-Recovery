@@ -1,0 +1,22 @@
+# AI Lost Object Recovery System - runtime dependencies
+# Tested with Python 3.13 on Linux (CPU). Python 3.11+ is required.
+# Lower bounds are the versions the project was tested against.
+
+# Deep learning (CPU wheels are installed by default from PyPI; for a smaller
+# CPU-only build see README -> "Installation")
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.3          # YOLO detection + ByteTrack
+open_clip_torch>=2.24     # CLIP image embeddings
+lapx>=0.5                 # required by ByteTrack (provides the `lap` module)
+
+# Vector search, CV, data
+faiss-cpu>=1.8
+opencv-python-headless>=4.9
+numpy>=1.26
+pandas>=2.1
+pillow>=10.2
+
+# UI and reports
+streamlit>=1.35
+reportlab>=4.0

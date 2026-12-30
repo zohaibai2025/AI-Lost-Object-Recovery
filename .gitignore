@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+# Secrets / local config
+.env
+*.key
+
+# Model weights (downloaded automatically at first run)
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+
+# Private data - NEVER commit CCTV footage, uploads or the history database
+data/uploads/*
+!data/uploads/.gitkeep
+data/sample_videos/*
+!data/sample_videos/.gitkeep
+data/sample_images/*
+!data/sample_images/.gitkeep
+data/*.db
+*.db
+*.sqlite3
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Generated outputs (crops/frames/clips contain footage)
+outputs/crops/*
+outputs/frames/*
+outputs/clips/*
+outputs/exports/*
+!outputs/*/.gitkeep
+
+# Screenshots for the README ARE allowed
+!docs/screenshots/*.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
